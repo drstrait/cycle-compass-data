@@ -1,226 +1,234 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261130",
-  "generated_at": "2026-11-30T21:56:42+08:00",
-  "next_trade_date": "20261201",
-  "valid_until": "2026-12-01T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261201",
+  "generated_at": "2026-12-01T15:50:44+08:00",
+  "next_trade_date": "20261202",
+  "valid_until": "2026-12-02T16:10:00+08:00",
   "market": {
-    "volume_yi": 23234,
-    "volume_ma20_yi": 16518,
-    "volume_ratio": 1.41,
-    "breadth_up": 4602,
-    "breadth_down": 522,
-    "breadth_pct": 88.2
+    "volume_yi": 18994,
+    "volume_ma20_yi": 16616,
+    "volume_ratio": 1.14,
+    "breadth_up": 1498,
+    "breadth_down": 3583,
+    "breadth_pct": 28.7
   },
   "ew": {
-    "value": 794.2,
-    "ma20": 789.73,
-    "ma60": 853.49,
-    "spread_pct": -1.85
+    "value": 786.59,
+    "ma20": 789.09,
+    "ma60": 851.2,
+    "spread_pct": 0.38
   },
   "regime": {
     "state": "下降(观察)",
-    "streak_days": 10,
-    "pending_transition": "震荡(第1日)"
+    "streak_days": 11,
+    "pending_transition": null
   },
   "limits": {
-    "up_count": 226,
-    "down_count": 0,
+    "up_count": 65,
+    "down_count": 16,
     "max_streak": 5,
     "ladder": [
       {
         "height": 5,
-        "count": 2
-      },
-      {
-        "height": 4,
         "count": 1
       },
       {
+        "height": 4,
+        "count": 3
+      },
+      {
         "height": 3,
-        "count": 10
+        "count": 11
       },
       {
         "height": 2,
-        "count": 133
+        "count": 6
       },
       {
         "height": 1,
-        "count": 80
+        "count": 44
       }
     ],
-    "promotion_rate_pct": 35,
-    "fried_rate_pct": 13,
-    "yesterday_premium_pct": 3.7,
-    "auction_one_word_count": 24
+    "promotion_rate_pct": 9,
+    "fried_rate_pct": 37,
+    "yesterday_premium_pct": 1.4,
+    "auction_one_word_count": 13
   },
   "sectors": {
     "top": [
       {
-        "name": "陶瓷行业",
-        "pct": 7.9
+        "name": "有色金属",
+        "pct": 1.3
       },
       {
-        "name": "电子器件",
-        "pct": 6.3
+        "name": "电力行业",
+        "pct": 1.1
       },
       {
-        "name": "次新股",
-        "pct": 6.1
+        "name": "供水供气",
+        "pct": 1.0
       },
       {
-        "name": "仪器仪表",
-        "pct": 5.5
+        "name": "酿酒行业",
+        "pct": 1.0
       },
       {
-        "name": "开发区",
-        "pct": 5.2
+        "name": "煤炭行业",
+        "pct": 1.0
       }
     ],
     "bottom": [
       {
-        "name": "公路桥梁",
-        "pct": -1.4
+        "name": "传媒娱乐",
+        "pct": -3.3
       },
       {
-        "name": "酿酒行业",
-        "pct": -0.2
+        "name": "机械行业",
+        "pct": -2.6
       },
       {
-        "name": "供水供气",
-        "pct": 0.7
+        "name": "次新股",
+        "pct": -2.2
       },
       {
-        "name": "电力行业",
-        "pct": 0.7
+        "name": "印刷包装",
+        "pct": -1.9
       },
       {
-        "name": "生物制药",
-        "pct": 0.8
+        "name": "飞机制造",
+        "pct": -1.9
       }
     ]
   },
   "mustread": [
     {
-      "code": "603030",
-      "name": "全筑股份",
-      "streak": 5,
-      "industry": "装修装饰",
-      "tor_f": 3.7,
-      "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 1.5
-    },
-    {
-      "code": "002872",
-      "name": "天圣制药",
-      "streak": 5,
-      "industry": "化学制药",
-      "tor_f": 15.5,
-      "first_seal": "093218",
-      "open_times": 0,
-      "seal_yi": 0.6
-    },
-    {
       "code": "002197",
       "name": "证通电子",
-      "streak": 4,
+      "streak": 5,
       "industry": "计算机设",
-      "tor_f": 0.8,
+      "tor_f": 4.5,
       "first_seal": "092500",
       "open_times": 0,
-      "seal_yi": 7.2
+      "seal_yi": 5.1
     },
     {
       "code": "000158",
       "name": "常山北明",
-      "streak": 3,
+      "streak": 4,
       "industry": "IT服务Ⅱ",
-      "tor_f": 0.8,
+      "tor_f": 1.4,
       "first_seal": "092500",
       "open_times": 0,
-      "seal_yi": 17.8
+      "seal_yi": 22.2
     },
     {
       "code": "002261",
       "name": "拓维信息",
-      "streak": 3,
+      "streak": 4,
       "industry": "软件开发",
-      "tor_f": 1.1,
+      "tor_f": 6.9,
+      "first_seal": "092500",
+      "open_times": 1,
+      "seal_yi": 4.1
+    },
+    {
+      "code": "603373",
+      "name": "安邦护卫",
+      "streak": 4,
+      "industry": "专业服务",
+      "tor_f": 0.8,
       "first_seal": "092500",
       "open_times": 0,
-      "seal_yi": 9.1
+      "seal_yi": 0.5
     },
     {
-      "code": "000889",
-      "name": "中嘉博创",
-      "streak": 3,
-      "industry": "通信服务",
-      "tor_f": 2.0,
-      "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 1.7
-    },
-    {
-      "code": "002081",
-      "name": "金 螳 螂",
-      "streak": 3,
-      "industry": "装修装饰",
-      "tor_f": 23.6,
-      "first_seal": "093942",
-      "open_times": 2,
-      "seal_yi": 1.3
-    },
-    {
-      "code": "600520",
-      "name": "三佳科技",
+      "code": "600641",
+      "name": "先导基电",
       "streak": 3,
       "industry": "半导体",
-      "tor_f": 2.2,
-      "first_seal": "092500",
+      "tor_f": 4.7,
+      "first_seal": "093002",
       "open_times": 0,
-      "seal_yi": 1.3
+      "seal_yi": 5.2
     },
     {
-      "code": "603386",
-      "name": "骏亚科技",
+      "code": "603608",
+      "name": "天创股份",
+      "streak": 3,
+      "industry": "服装家纺",
+      "tor_f": 0.5,
+      "first_seal": "092502",
+      "open_times": 0,
+      "seal_yi": 2.1
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "streak": 3,
+      "industry": "通信设备",
+      "tor_f": 12.3,
+      "first_seal": "093639",
+      "open_times": 6,
+      "seal_yi": 1.6
+    },
+    {
+      "code": "603186",
+      "name": "华正新材",
       "streak": 3,
       "industry": "元件",
-      "tor_f": 8.9,
-      "first_seal": "093003",
-      "open_times": 0,
-      "seal_yi": 1.0
+      "tor_f": 17.1,
+      "first_seal": "094046",
+      "open_times": 6,
+      "seal_yi": 1.5
     },
     {
-      "code": "002298",
-      "name": "中电鑫龙",
+      "code": "000766",
+      "name": "通化金马",
       "streak": 3,
-      "industry": "电网设备",
-      "tor_f": 10.2,
-      "first_seal": "093236",
-      "open_times": 2,
-      "seal_yi": 0.9
+      "industry": "化学制药",
+      "tor_f": 0.8,
+      "first_seal": "092500",
+      "open_times": 0,
+      "seal_yi": 1.2
+    },
+    {
+      "code": "000026",
+      "name": "飞亚达",
+      "streak": 3,
+      "industry": "饰品",
+      "tor_f": 5.0,
+      "first_seal": "093054",
+      "open_times": 0,
+      "seal_yi": 0.8
     }
   ],
   "golden_grid": {
     "basis": "next_open",
     "fired": false,
     "g1": [],
-    "g1_near": [],
+    "g1_near": [
+      {
+        "l1": "传媒",
+        "today_pct": -3.86,
+        "p10_pct": -4.9,
+        "p60_pct": 11.9,
+        "mv_median_yi": 63.0
+      }
+    ],
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
       "fire": false,
-      "dd_pct": -13.8,
+      "dd_pct": -14.7,
       "last3": [
-        -0.5,
         7.18,
-        3.58
+        3.58,
+        -0.96
       ]
     },
     "g4": {
       "fire": false,
-      "n": 13
+      "n": 15
     },
     "base_rates": {
       "g1": "T+10 +8.1%/81% (n=234)",
@@ -229,90 +237,53 @@
     }
   },
   "ice": {
-    "red": 4602,
-    "total": 5219,
-    "prev_red": 5025,
+    "red": 1498,
+    "total": 5221,
+    "prev_red": 4602,
     "ice": false,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": 1.89,
+    "sh_pct": -0.58,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 5,
+    "social_n": 1,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-11-30",
-    "n_limit_down": 0,
+    "social_asof": "2026-12-01",
+    "n_limit_down": 16,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
   },
   "expect_open": {
-    "n": 29,
-    "below": 14,
-    "below_pct": 48.3,
-    "sealed_ok": 9,
-    "sealed_below": 4,
+    "n": 145,
+    "below": 134,
+    "below_pct": 92.4,
+    "sealed_ok": 7,
+    "sealed_below": 8,
     "below_names": [
-      "盛达资源",
-      "天圣制药",
-      "华软科技",
-      "大港股份",
-      "崇达技术",
-      "东晶电子"
+      "兴森科技",
+      "中瓷电子",
+      "力鼎光电",
+      "国机精工",
+      "奥普光电",
+      "润建股份"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
-    "n_limit_up": 221,
-    "n_weak": 112,
+    "n_limit_up": 64,
+    "n_weak": 11,
     "threshold": 0.05,
-    "low_second": [
-      {
-        "name": "金海通",
-        "weak": false,
-        "seal_ratio": 0.715,
-        "pos60": 0.2
-      },
-      {
-        "name": "意华股份",
-        "weak": false,
-        "seal_ratio": 0.212,
-        "pos60": 0.27
-      },
-      {
-        "name": "时空科技",
-        "weak": false,
-        "seal_ratio": 1.01,
-        "pos60": 0.29
-      },
-      {
-        "name": "华懋科技",
-        "weak": false,
-        "seal_ratio": 0.179,
-        "pos60": 0.18
-      },
-      {
-        "name": "华正新材",
-        "weak": false,
-        "seal_ratio": 0.121,
-        "pos60": 0.18
-      },
-      {
-        "name": "通化金马",
-        "weak": false,
-        "seal_ratio": 0.953,
-        "pos60": 0.28
-      }
-    ],
-    "n_low_second": 58,
-    "n_low_second_weak": 43,
+    "low_second": [],
+    "n_low_second": 0,
+    "n_low_second_weak": 0,
     "note": "可买性标记,不计质量",
     "base_rate": "低位二板弱封 T+5 +7.0%/74%(硬封 +9.6%);全体二板弱封 −3.8%/38%"
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 23234,
-    "green": true
+    "value_yi": 18994,
+    "green": false
   }
 }
