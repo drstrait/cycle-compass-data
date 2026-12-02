@@ -1,23 +1,23 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261202",
-  "generated_at": "2026-12-02T15:50:38+08:00",
+  "generated_at": "2026-12-02T22:00:11+08:00",
   "next_trade_date": "20261203",
   "valid_until": "2026-12-03T16:10:00+08:00",
   "market": {
     "volume_yi": 18156,
-    "volume_ma20_yi": 16505,
+    "volume_ma20_yi": 16506,
     "volume_ratio": 1.1,
     "breadth_up": 3506,
     "breadth_down": 1539,
     "breadth_pct": 67.2
   },
   "ew": {
-    "value": 795.61,
-    "ma20": 787.72,
+    "value": 795.82,
+    "ma20": 787.73,
     "ma60": 849.0,
-    "spread_pct": -0.87
+    "spread_pct": -0.9
   },
   "regime": {
     "state": "下降(观察)",
@@ -258,12 +258,12 @@
     "sealed_ok": 2,
     "sealed_below": 4,
     "below_names": [
-      "北特科技",
-      "金沃股份",
-      "华正新材",
-      "青海春天",
+      "光迅科技",
+      "吉大正元",
+      "拓维信息",
       "通化金马",
-      "拓维信息"
+      "证通电子",
+      "青海春天"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
