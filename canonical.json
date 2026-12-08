@@ -1,37 +1,37 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261207",
-  "generated_at": "2026-12-07T22:13:25+08:00",
-  "next_trade_date": "20261208",
-  "valid_until": "2026-12-08T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261208",
+  "generated_at": "2026-12-08T15:51:08+08:00",
+  "next_trade_date": "20261209",
+  "valid_until": "2026-12-09T16:10:00+08:00",
   "market": {
-    "volume_yi": 15735,
-    "volume_ma20_yi": 16490,
-    "volume_ratio": 0.95,
-    "breadth_up": 1534,
-    "breadth_down": 3554,
-    "breadth_pct": 29.4
+    "volume_yi": 15540,
+    "volume_ma20_yi": 16515,
+    "volume_ratio": 0.94,
+    "breadth_up": 4882,
+    "breadth_down": 306,
+    "breadth_pct": 93.5
   },
   "ew": {
-    "value": 757.55,
-    "ma20": 779.53,
-    "ma60": 842.01,
-    "spread_pct": 1.01
+    "value": 784.1,
+    "ma20": 776.71,
+    "ma60": 839.71,
+    "spread_pct": -2.42
   },
   "regime": {
     "state": "下降(标准熊)",
-    "streak_days": 15,
-    "pending_transition": null
+    "streak_days": 16,
+    "pending_transition": "震荡(第1日)"
   },
   "limits": {
-    "up_count": 51,
-    "down_count": 42,
+    "up_count": 108,
+    "down_count": 4,
     "max_streak": 4,
     "ladder": [
       {
         "height": 4,
-        "count": 2
+        "count": 1
       },
       {
         "height": 3,
@@ -39,194 +39,179 @@
       },
       {
         "height": 2,
-        "count": 5
+        "count": 9
       },
       {
         "height": 1,
-        "count": 41
+        "count": 95
       }
     ],
-    "promotion_rate_pct": 27,
-    "fried_rate_pct": 31,
-    "yesterday_premium_pct": 2.2,
-    "auction_one_word_count": 6
+    "promotion_rate_pct": 25,
+    "fried_rate_pct": 19,
+    "yesterday_premium_pct": 2.5,
+    "auction_one_word_count": 5
   },
   "sectors": {
     "top": [
       {
+        "name": "飞机制造",
+        "pct": 6.6
+      },
+      {
+        "name": "房地产",
+        "pct": 4.2
+      },
+      {
+        "name": "有色金属",
+        "pct": 4.1
+      },
+      {
         "name": "家具行业",
-        "pct": 4.0
+        "pct": 3.7
       },
       {
-        "name": "酿酒行业",
-        "pct": 2.6
-      },
-      {
-        "name": "酒店旅游",
-        "pct": 2.1
-      },
-      {
-        "name": "食品行业",
-        "pct": 2.1
-      },
-      {
-        "name": "商业百货",
-        "pct": 1.4
+        "name": "陶瓷行业",
+        "pct": 3.6
       }
     ],
     "bottom": [
       {
-        "name": "飞机制造",
-        "pct": -5.1
-      },
-      {
-        "name": "纺织机械",
-        "pct": -4.8
-      },
-      {
-        "name": "次新股",
-        "pct": -3.8
+        "name": "酿酒行业",
+        "pct": -1.6
       },
       {
         "name": "开发区",
-        "pct": -3.4
+        "pct": -0.5
       },
       {
-        "name": "电子器件",
-        "pct": -3.4
+        "name": "食品行业",
+        "pct": 0.0
+      },
+      {
+        "name": "金融行业",
+        "pct": 0.2
+      },
+      {
+        "name": "公路桥梁",
+        "pct": 0.5
       }
     ]
   },
   "mustread": [
     {
-      "code": "603232",
-      "name": "格尔软件",
-      "streak": 4,
-      "industry": "软件开发",
-      "tor_f": 3.2,
-      "first_seal": "092501",
-      "open_times": 0,
-      "seal_yi": 3.2
-    },
-    {
-      "code": "000536",
-      "name": "华映科技",
-      "streak": 4,
-      "industry": "光学光电",
-      "tor_f": 19.7,
-      "first_seal": "092500",
-      "open_times": 3,
-      "seal_yi": 0.8
-    },
-    {
-      "code": "001255",
-      "name": "博菲电气",
-      "streak": 3,
-      "industry": "塑料",
-      "tor_f": 30.1,
-      "first_seal": "093348",
-      "open_times": 2,
-      "seal_yi": 2.8
-    },
-    {
-      "code": "000555",
-      "name": "神州信息",
-      "streak": 3,
-      "industry": "IT服务Ⅱ",
-      "tor_f": 8.8,
-      "first_seal": "093003",
-      "open_times": 0,
-      "seal_yi": 1.7
-    },
-    {
       "code": "002268",
       "name": "电科网安",
-      "streak": 3,
+      "streak": 4,
       "industry": "计算机设",
       "tor_f": 30.3,
-      "first_seal": "093457",
-      "open_times": 4,
-      "seal_yi": 0.6
-    },
-    {
-      "code": "603038",
-      "name": "华立股份",
-      "streak": 2,
-      "industry": "装修建材",
-      "tor_f": 2.4,
-      "first_seal": "092502",
+      "first_seal": "142036",
       "open_times": 0,
-      "seal_yi": 1.3
-    },
-    {
-      "code": "603838",
-      "name": "四通股份",
-      "streak": 2,
-      "industry": "家居用品",
-      "tor_f": 0.3,
-      "first_seal": "092502",
-      "open_times": 0,
-      "seal_yi": 0.9
-    },
-    {
-      "code": "002855",
-      "name": "捷荣技术",
-      "streak": 2,
-      "industry": "消费电子",
-      "tor_f": 7.0,
-      "first_seal": "093000",
-      "open_times": 0,
-      "seal_yi": 0.7
+      "seal_yi": 1.2
     },
     {
       "code": "000521",
       "name": "长虹美菱",
-      "streak": 2,
+      "streak": 3,
       "industry": "白色家电",
-      "tor_f": 18.1,
-      "first_seal": "093039",
+      "tor_f": 12.8,
+      "first_seal": "093133",
+      "open_times": 0,
+      "seal_yi": 1.5
+    },
+    {
+      "code": "603038",
+      "name": "华立股份",
+      "streak": 3,
+      "industry": "装修建材",
+      "tor_f": 24.6,
+      "first_seal": "093118",
       "open_times": 2,
       "seal_yi": 0.6
     },
     {
-      "code": "603919",
-      "name": "金徽酒",
+      "code": "002855",
+      "name": "捷荣技术",
+      "streak": 3,
+      "industry": "消费电子",
+      "tor_f": 39.9,
+      "first_seal": "093006",
+      "open_times": 5,
+      "seal_yi": 0.2
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
       "streak": 2,
-      "industry": "白酒Ⅱ",
-      "tor_f": 15.0,
-      "first_seal": "131202",
-      "open_times": 2,
-      "seal_yi": 0.3
+      "industry": "酒店餐饮",
+      "tor_f": 2.6,
+      "first_seal": "092500",
+      "open_times": 0,
+      "seal_yi": 1.2
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
+      "streak": 2,
+      "industry": "一般零售",
+      "tor_f": 12.2,
+      "first_seal": "093001",
+      "open_times": 0,
+      "seal_yi": 0.7
+    },
+    {
+      "code": "601579",
+      "name": "会稽山",
+      "streak": 2,
+      "industry": "非白酒",
+      "tor_f": 25.7,
+      "first_seal": "093342",
+      "open_times": 1,
+      "seal_yi": 0.6
+    },
+    {
+      "code": "002868",
+      "name": "绿康生化",
+      "streak": 2,
+      "industry": "动物保健",
+      "tor_f": 1.8,
+      "first_seal": "093009",
+      "open_times": 0,
+      "seal_yi": 0.5
+    },
+    {
+      "code": "603080",
+      "name": "新疆火炬",
+      "streak": 2,
+      "industry": "燃气Ⅱ",
+      "tor_f": 21.5,
+      "first_seal": "105304",
+      "open_times": 0,
+      "seal_yi": 0.4
+    },
+    {
+      "code": "603112",
+      "name": "华翔股份",
+      "streak": 2,
+      "industry": "家电零部",
+      "tor_f": 18.9,
+      "first_seal": "110228",
+      "open_times": 1,
+      "seal_yi": 0.4
     }
   ],
   "golden_grid": {
     "basis": "next_open",
     "fired": true,
     "g1": [],
-    "g1_near": [
-      {
-        "l1": "国防军工",
-        "today_pct": -4.14,
-        "p10_pct": 8.9,
-        "p60_pct": -16.8,
-        "mv_median_yi": 60.0
-      },
-      {
-        "l1": "电子",
-        "today_pct": -3.74,
-        "p10_pct": 12.4,
-        "p60_pct": -19.8,
-        "mv_median_yi": 75.0
-      }
-    ],
+    "g1_near": [],
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
       "fire": false,
-      "dd_pct": -17.5,
+      "dd_pct": -14.6,
       "last3": [
-        0.74,
         -3.94,
-        -1.42
+        -1.42,
+        3.5
       ]
     },
     "g4": {
@@ -240,20 +225,20 @@
     }
   },
   "ice": {
-    "red": 1534,
-    "total": 5220,
-    "prev_red": 448,
+    "red": 4882,
+    "total": 5221,
+    "prev_red": 1534,
     "ice": false,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": -0.5,
+    "sh_pct": 1.08,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 1,
+    "social_n": 0,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-07",
-    "n_limit_down": 42,
+    "social_asof": "2026-12-08",
+    "n_limit_down": 4,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
@@ -262,31 +247,38 @@
     "n": 10,
     "below": 8,
     "below_pct": 80.0,
-    "sealed_ok": 2,
-    "sealed_below": 3,
+    "sealed_ok": 0,
+    "sealed_below": 4,
     "below_names": [
-      "金浦钛业",
-      "电科网安",
+      "捷荣技术",
+      "神州信息",
+      "格尔软件",
       "博菲电气",
-      "三未信安",
-      "兰石重装",
-      "大唐电信"
+      "华立股份",
+      "华映科技"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
-    "n_limit_up": 51,
-    "n_weak": 9,
+    "n_limit_up": 108,
+    "n_weak": 17,
     "threshold": 0.05,
-    "low_second": [],
-    "n_low_second": 0,
+    "low_second": [
+      {
+        "name": "会稽山",
+        "weak": false,
+        "seal_ratio": 0.052,
+        "pos60": 0.27
+      }
+    ],
+    "n_low_second": 1,
     "n_low_second_weak": 0,
     "note": "可买性标记,不计质量",
     "base_rate": "低位二板弱封 T+5 +7.0%/74%(硬封 +9.6%);全体二板弱封 −3.8%/38%"
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 15735,
+    "value_yi": 15540,
     "green": false
   }
 }
