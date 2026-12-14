@@ -1,36 +1,40 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261211",
-  "generated_at": "2026-12-11T22:27:55+08:00",
-  "next_trade_date": "20261214",
-  "valid_until": "2026-12-14T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261214",
+  "generated_at": "2026-12-14T15:51:03+08:00",
+  "next_trade_date": "20261215",
+  "valid_until": "2026-12-15T16:10:00+08:00",
   "market": {
-    "volume_yi": 17141,
-    "volume_ma20_yi": 16286,
-    "volume_ratio": 1.05,
-    "breadth_up": 2837,
-    "breadth_down": 2220,
-    "breadth_pct": 54.3
+    "volume_yi": 14893,
+    "volume_ma20_yi": 16289,
+    "volume_ratio": 0.91,
+    "breadth_up": 3449,
+    "breadth_down": 1614,
+    "breadth_pct": 66.1
   },
   "ew": {
-    "value": 788.05,
-    "ma20": 768.85,
-    "ma60": 832.77,
-    "spread_pct": -0.8
+    "value": 793.85,
+    "ma20": 768.51,
+    "ma60": 831.09,
+    "spread_pct": -0.64
   },
   "regime": {
     "state": "震荡(衰竭)",
-    "streak_days": 2,
+    "streak_days": 3,
     "pending_transition": null
   },
   "limits": {
-    "up_count": 57,
+    "up_count": 50,
     "down_count": 6,
-    "max_streak": 5,
+    "max_streak": 6,
     "ladder": [
       {
-        "height": 5,
+        "height": 6,
+        "count": 1
+      },
+      {
+        "height": 4,
         "count": 1
       },
       {
@@ -39,61 +43,61 @@
       },
       {
         "height": 2,
-        "count": 11
+        "count": 10
       },
       {
         "height": 1,
-        "count": 42
+        "count": 35
       }
     ],
-    "promotion_rate_pct": 25,
-    "fried_rate_pct": 21,
-    "yesterday_premium_pct": 1.6,
-    "auction_one_word_count": 6
+    "promotion_rate_pct": 26,
+    "fried_rate_pct": 46,
+    "yesterday_premium_pct": 2.5,
+    "auction_one_word_count": 10
   },
   "sectors": {
     "top": [
       {
-        "name": "家电行业",
-        "pct": 3.0
+        "name": "电力行业",
+        "pct": 2.3
       },
       {
         "name": "医疗器械",
-        "pct": 2.4
+        "pct": 2.1
       },
       {
-        "name": "酒店旅游",
-        "pct": 2.0
-      },
-      {
-        "name": "造纸行业",
+        "name": "服装鞋类",
         "pct": 1.9
       },
       {
-        "name": "摩托车",
+        "name": "钢铁行业",
         "pct": 1.9
+      },
+      {
+        "name": "建筑建材",
+        "pct": 1.7
       }
     ],
     "bottom": [
       {
-        "name": "电子器件",
-        "pct": -2.7
+        "name": "酒店旅游",
+        "pct": -1.1
       },
       {
-        "name": "有色金属",
-        "pct": -2.1
+        "name": "次新股",
+        "pct": -1.0
       },
       {
-        "name": "电子信息",
-        "pct": -1.8
+        "name": "陶瓷行业",
+        "pct": -0.8
       },
       {
-        "name": "飞机制造",
-        "pct": -1.3
+        "name": "开发区",
+        "pct": -0.3
       },
       {
-        "name": "船舶制造",
-        "pct": -1.2
+        "name": "印刷包装",
+        "pct": -0.2
       }
     ]
   },
@@ -101,122 +105,122 @@
     {
       "code": "000721",
       "name": "西安饮食",
-      "streak": 5,
+      "streak": 6,
       "industry": "酒店餐饮",
-      "tor_f": 4.5,
+      "tor_f": 48.8,
       "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 3.7
-    },
-    {
-      "code": "000888",
-      "name": "峨眉山Ａ",
-      "streak": 3,
-      "industry": "旅游及景",
-      "tor_f": 5.5,
-      "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 2.3
-    },
-    {
-      "code": "002017",
-      "name": "东信和平",
-      "streak": 3,
-      "industry": "通信设备",
-      "tor_f": 24.1,
-      "first_seal": "094051",
-      "open_times": 1,
-      "seal_yi": 1.6
+      "open_times": 8,
+      "seal_yi": 0.6
     },
     {
       "code": "603370",
       "name": "华新精科",
-      "streak": 3,
+      "streak": 4,
       "industry": "电机Ⅱ",
-      "tor_f": 15.8,
-      "first_seal": "093003",
-      "open_times": 2,
-      "seal_yi": 0.6
-    },
-    {
-      "code": "000030",
-      "name": "富奥股份",
-      "streak": 2,
-      "industry": "汽车零部",
-      "tor_f": 9.6,
-      "first_seal": "093000",
-      "open_times": 0,
-      "seal_yi": 3.0
-    },
-    {
-      "code": "000530",
-      "name": "冰山冷热",
-      "streak": 2,
-      "industry": "通用设备",
-      "tor_f": 25.3,
-      "first_seal": "093757",
-      "open_times": 0,
-      "seal_yi": 2.1
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "streak": 2,
-      "industry": "IT服务Ⅱ",
-      "tor_f": 15.1,
-      "first_seal": "094913",
-      "open_times": 0,
-      "seal_yi": 1.5
-    },
-    {
-      "code": "002696",
-      "name": "百洋股份",
-      "streak": 2,
-      "industry": "饲料",
-      "tor_f": 29.2,
-      "first_seal": "094515",
+      "tor_f": 7.7,
+      "first_seal": "093006",
       "open_times": 0,
       "seal_yi": 0.9
     },
     {
-      "code": "000812",
-      "name": "陕西金叶",
-      "streak": 2,
-      "industry": "包装印刷",
-      "tor_f": 15.9,
-      "first_seal": "094721",
+      "code": "600797",
+      "name": "浙大网新",
+      "streak": 3,
+      "industry": "IT服务Ⅱ",
+      "tor_f": 1.8,
+      "first_seal": "092500",
       "open_times": 0,
-      "seal_yi": 0.8
+      "seal_yi": 9.0
     },
     {
-      "code": "600712",
-      "name": "南宁百货",
+      "code": "603191",
+      "name": "望变电气",
+      "streak": 3,
+      "industry": "电网设备",
+      "tor_f": 21.1,
+      "first_seal": "094909",
+      "open_times": 1,
+      "seal_yi": 0.4
+    },
+    {
+      "code": "605179",
+      "name": "一鸣食品",
+      "streak": 3,
+      "industry": "饮料乳品",
+      "tor_f": 55.5,
+      "first_seal": "093932",
+      "open_times": 2,
+      "seal_yi": 0.1
+    },
+    {
+      "code": "002432",
+      "name": "九安医疗",
       "streak": 2,
-      "industry": "一般零售",
-      "tor_f": 18.7,
-      "first_seal": "103653",
+      "industry": "医疗器械",
+      "tor_f": 1.9,
+      "first_seal": "092500",
       "open_times": 0,
-      "seal_yi": 0.7
+      "seal_yi": 4.0
+    },
+    {
+      "code": "001230",
+      "name": "劲旅环境",
+      "streak": 2,
+      "industry": "环境治理",
+      "tor_f": 15.5,
+      "first_seal": "093221",
+      "open_times": 2,
+      "seal_yi": 3.2
+    },
+    {
+      "code": "600396",
+      "name": "华电辽能",
+      "streak": 2,
+      "industry": "电力",
+      "tor_f": 15.2,
+      "first_seal": "094632",
+      "open_times": 0,
+      "seal_yi": 3.1
+    },
+    {
+      "code": "600126",
+      "name": "杭钢股份",
+      "streak": 2,
+      "industry": "普钢",
+      "tor_f": 2.1,
+      "first_seal": "092500",
+      "open_times": 0,
+      "seal_yi": 2.5
+    },
+    {
+      "code": "000818",
+      "name": "航锦科技",
+      "streak": 2,
+      "industry": "化学原料",
+      "tor_f": 3.1,
+      "first_seal": "092500",
+      "open_times": 0,
+      "seal_yi": 1.3
     }
   ],
   "golden_grid": {
     "basis": "next_open",
-    "fired": false,
+    "fired": true,
     "g1": [],
     "g1_near": [],
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
-      "fire": false,
-      "dd_pct": -14.0,
+      "fire": true,
+      "dd_pct": -13.4,
       "last3": [
-        -1.12,
         1.53,
-        0.22
+        0.22,
+        0.74
       ]
     },
     "g4": {
       "fire": false,
-      "n": 16
+      "n": 17
     },
     "base_rates": {
       "g1": "T+10 +8.1%/81% (n=234)",
@@ -225,60 +229,53 @@
     }
   },
   "ice": {
-    "red": 2837,
-    "total": 5222,
-    "prev_red": 4362,
+    "red": 3449,
+    "total": 5220,
+    "prev_red": 2837,
     "ice": false,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": -0.65,
+    "sh_pct": 0.1,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 0,
+    "social_n": 2,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-11",
+    "social_asof": "2026-12-14",
     "n_limit_down": 6,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
   },
   "expect_open": {
-    "n": 13,
-    "below": 8,
-    "below_pct": 61.5,
-    "sealed_ok": 3,
-    "sealed_below": 1,
+    "n": 15,
+    "below": 12,
+    "below_pct": 80.0,
+    "sealed_ok": 2,
+    "sealed_below": 3,
     "below_names": [
-      "诚邦股份",
-      "东信和平",
-      "银宝山新",
-      "百傲化学",
-      "宏柏新材",
-      "快克智能"
+      "华新精科",
+      "一鸣食品",
+      "桂林旅游",
+      "富奥股份",
+      "百洋股份",
+      "东信和平"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
-    "n_limit_up": 57,
-    "n_weak": 6,
+    "n_limit_up": 50,
+    "n_weak": 11,
     "threshold": 0.05,
-    "low_second": [
-      {
-        "name": "百洋股份",
-        "weak": false,
-        "seal_ratio": 0.224,
-        "pos60": 0.26
-      }
-    ],
-    "n_low_second": 1,
+    "low_second": [],
+    "n_low_second": 0,
     "n_low_second_weak": 0,
     "note": "可买性标记,不计质量",
     "base_rate": "低位二板弱封 T+5 +7.0%/74%(硬封 +9.6%);全体二板弱封 −3.8%/38%"
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 17141,
+    "value_yi": 14893,
     "green": false
   }
 }
