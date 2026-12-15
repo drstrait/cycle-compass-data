@@ -1,23 +1,23 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261215",
-  "generated_at": "2026-12-15T15:50:59+08:00",
+  "generated_at": "2026-12-15T22:28:17+08:00",
   "next_trade_date": "20261216",
   "valid_until": "2026-12-16T16:10:00+08:00",
   "market": {
     "volume_yi": 13513,
     "volume_ma20_yi": 16236,
     "volume_ratio": 0.83,
-    "breadth_up": 2033,
+    "breadth_up": 2034,
     "breadth_down": 3030,
     "breadth_pct": 39.0
   },
   "ew": {
-    "value": 791.61,
-    "ma20": 768.68,
+    "value": 791.49,
+    "ma20": 768.67,
     "ma60": 829.28,
-    "spread_pct": 0.16
+    "spread_pct": 0.18
   },
   "regime": {
     "state": "震荡(衰竭)",
@@ -181,7 +181,7 @@
     }
   },
   "ice": {
-    "red": 2033,
+    "red": 2034,
     "total": 5219,
     "prev_red": 3449,
     "ice": false,
@@ -206,12 +206,12 @@
     "sealed_ok": 0,
     "sealed_below": 1,
     "below_names": [
-      "九安医疗",
-      "劲旅环境",
-      "顺控发展",
-      "浙大网新",
+      "西安饮食",
       "一鸣食品",
-      "杭钢股份"
+      "康力源",
+      "杭钢股份",
+      "大连热电",
+      "九安医疗"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
