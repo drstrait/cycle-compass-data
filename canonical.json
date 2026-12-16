@@ -1,32 +1,32 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261215",
-  "generated_at": "2026-12-15T22:28:17+08:00",
-  "next_trade_date": "20261216",
-  "valid_until": "2026-12-16T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261216",
+  "generated_at": "2026-12-16T15:51:44+08:00",
+  "next_trade_date": "20261217",
+  "valid_until": "2026-12-17T16:10:00+08:00",
   "market": {
-    "volume_yi": 13513,
-    "volume_ma20_yi": 16236,
-    "volume_ratio": 0.83,
-    "breadth_up": 2034,
-    "breadth_down": 3030,
-    "breadth_pct": 39.0
+    "volume_yi": 14016,
+    "volume_ma20_yi": 16252,
+    "volume_ratio": 0.86,
+    "breadth_up": 1416,
+    "breadth_down": 3699,
+    "breadth_pct": 27.1
   },
   "ew": {
-    "value": 791.49,
-    "ma20": 768.67,
-    "ma60": 829.28,
-    "spread_pct": 0.18
+    "value": 786.14,
+    "ma20": 768.97,
+    "ma60": 827.59,
+    "spread_pct": 0.53
   },
   "regime": {
     "state": "震荡(衰竭)",
-    "streak_days": 4,
+    "streak_days": 5,
     "pending_transition": null
   },
   "limits": {
-    "up_count": 40,
-    "down_count": 31,
+    "up_count": 32,
+    "down_count": 25,
     "max_streak": 3,
     "ladder": [
       {
@@ -35,124 +35,114 @@
       },
       {
         "height": 2,
-        "count": 5
+        "count": 4
       },
       {
         "height": 1,
-        "count": 34
+        "count": 27
       }
     ],
     "promotion_rate_pct": 12,
-    "fried_rate_pct": 41,
-    "yesterday_premium_pct": 2.8,
-    "auction_one_word_count": 8
+    "fried_rate_pct": 40,
+    "yesterday_premium_pct": 1.3,
+    "auction_one_word_count": 3
   },
   "sectors": {
     "top": [
       {
         "name": "摩托车",
-        "pct": 3.0
-      },
-      {
-        "name": "供水供气",
-        "pct": 2.2
-      },
-      {
-        "name": "次新股",
-        "pct": 2.0
-      },
-      {
-        "name": "电子器件",
         "pct": 1.6
       },
       {
-        "name": "陶瓷行业",
-        "pct": 1.5
+        "name": "机械行业",
+        "pct": 1.2
+      },
+      {
+        "name": "次新股",
+        "pct": 1.1
+      },
+      {
+        "name": "煤炭行业",
+        "pct": 0.8
+      },
+      {
+        "name": "电子信息",
+        "pct": 0.4
       }
     ],
     "bottom": [
       {
         "name": "酒店旅游",
-        "pct": -2.6
+        "pct": -3.3
       },
       {
-        "name": "农林牧渔",
-        "pct": -2.0
+        "name": "家电行业",
+        "pct": -2.4
+      },
+      {
+        "name": "陶瓷行业",
+        "pct": -2.3
       },
       {
         "name": "纺织行业",
-        "pct": -1.9
+        "pct": -2.2
       },
       {
-        "name": "医疗器械",
-        "pct": -1.8
-      },
-      {
-        "name": "开发区",
-        "pct": -1.5
+        "name": "服装鞋类",
+        "pct": -2.1
       }
     ]
   },
   "mustread": [
     {
-      "code": "600719",
-      "name": "大连热电",
-      "streak": 3,
-      "industry": "电力",
-      "tor_f": 4.1,
-      "first_seal": "092502",
-      "open_times": 0,
-      "seal_yi": 1.1
-    },
-    {
-      "code": "002364",
-      "name": "中恒电气",
-      "streak": 2,
-      "industry": "其他电源",
-      "tor_f": 24.3,
-      "first_seal": "111924",
-      "open_times": 0,
-      "seal_yi": 1.5
-    },
-    {
       "code": "600376",
       "name": "首开股份",
+      "streak": 3,
+      "industry": "房地产开",
+      "tor_f": 4.0,
+      "first_seal": "092501",
+      "open_times": 0,
+      "seal_yi": 0.9
+    },
+    {
+      "code": "002133",
+      "name": "广宇集团",
       "streak": 2,
       "industry": "房地产开",
-      "tor_f": 5.5,
-      "first_seal": "093007",
-      "open_times": 0,
-      "seal_yi": 1.0
-    },
-    {
-      "code": "000572",
-      "name": "海马汽车",
-      "streak": 2,
-      "industry": "乘用车",
-      "tor_f": 16.0,
-      "first_seal": "093009",
-      "open_times": 1,
-      "seal_yi": 0.6
-    },
-    {
-      "code": "001259",
-      "name": "利仁科技",
-      "streak": 2,
-      "industry": "小家电",
-      "tor_f": 2.6,
+      "tor_f": 8.6,
       "first_seal": "093000",
       "open_times": 0,
-      "seal_yi": 0.5
+      "seal_yi": 2.4
     },
     {
-      "code": "001212",
-      "name": "中旗新材",
+      "code": "003021",
+      "name": "兆威机电",
       "streak": 2,
-      "industry": "装修建材",
-      "tor_f": 16.4,
-      "first_seal": "101206",
-      "open_times": 3,
-      "seal_yi": 0.2
+      "industry": "电机Ⅱ",
+      "tor_f": 20.6,
+      "first_seal": "093139",
+      "open_times": 1,
+      "seal_yi": 2.0
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "streak": 2,
+      "industry": "半导体",
+      "tor_f": 9.9,
+      "first_seal": "095114",
+      "open_times": 0,
+      "seal_yi": 0.9
+    },
+    {
+      "code": "603926",
+      "name": "铁流股份",
+      "streak": 2,
+      "industry": "汽车零部",
+      "tor_f": 17.8,
+      "first_seal": "104418",
+      "open_times": 1,
+      "seal_yi": 0.4
     }
   ],
   "golden_grid": {
@@ -163,16 +153,16 @@
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
       "fire": false,
-      "dd_pct": -13.7,
+      "dd_pct": -14.3,
       "last3": [
-        0.22,
         0.74,
-        -0.3
+        -0.31,
+        -0.68
       ]
     },
     "g4": {
       "fire": false,
-      "n": 18
+      "n": 13
     },
     "base_rates": {
       "g1": "T+10 +8.1%/81% (n=234)",
@@ -181,43 +171,42 @@
     }
   },
   "ice": {
-    "red": 2034,
+    "red": 1416,
     "total": 5219,
-    "prev_red": 3449,
+    "prev_red": 2033,
     "ice": false,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": -0.14,
+    "sh_pct": -0.15,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
     "social_n": 1,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-15",
-    "n_limit_down": 31,
+    "social_asof": "2026-12-16",
+    "n_limit_down": 25,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
   },
   "expect_open": {
-    "n": 15,
-    "below": 12,
-    "below_pct": 80.0,
-    "sealed_ok": 0,
-    "sealed_below": 1,
+    "n": 6,
+    "below": 5,
+    "below_pct": 83.3,
+    "sealed_ok": 1,
+    "sealed_below": 0,
     "below_names": [
-      "西安饮食",
-      "一鸣食品",
-      "康力源",
-      "杭钢股份",
-      "大连热电",
-      "九安医疗"
+      "利仁科技",
+      "中旗新材",
+      "中恒电气",
+      "海马汽车",
+      "大连热电"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
-    "n_limit_up": 40,
-    "n_weak": 7,
+    "n_limit_up": 32,
+    "n_weak": 6,
     "threshold": 0.05,
     "low_second": [],
     "n_low_second": 0,
@@ -227,7 +216,7 @@
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 13513,
+    "value_yi": 14016,
     "green": false
   }
 }
