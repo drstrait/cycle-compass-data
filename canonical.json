@@ -1,8 +1,8 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261221",
-  "generated_at": "2026-12-21T15:51:06+08:00",
+  "generated_at": "2026-12-21T23:28:13+08:00",
   "next_trade_date": "20261222",
   "valid_until": "2026-12-22T16:10:00+08:00",
   "market": {
@@ -10,14 +10,14 @@
     "volume_ma20_yi": 16141,
     "volume_ratio": 0.84,
     "breadth_up": 4389,
-    "breadth_down": 744,
+    "breadth_down": 745,
     "breadth_pct": 84.1
   },
   "ew": {
-    "value": 800.09,
-    "ma20": 776.09,
-    "ma60": 821.81,
-    "spread_pct": -2.05
+    "value": 799.73,
+    "ma20": 776.07,
+    "ma60": 821.8,
+    "spread_pct": -2.0
   },
   "regime": {
     "state": "震荡(修复)",
@@ -240,12 +240,12 @@
     "sealed_ok": 4,
     "sealed_below": 2,
     "below_names": [
-      "国光电器",
       "三羊马",
-      "汇源通信",
-      "三星新材",
+      "中广核技",
+      "国光电器",
       "茂硕电源",
-      "中广核技"
+      "汇源通信",
+      "三星新材"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
