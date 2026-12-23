@@ -1,99 +1,95 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261222",
-  "generated_at": "2026-12-22T23:21:09+08:00",
-  "next_trade_date": "20261223",
-  "valid_until": "2026-12-23T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261223",
+  "generated_at": "2026-12-23T15:51:59+08:00",
+  "next_trade_date": "20261224",
+  "valid_until": "2026-12-24T16:10:00+08:00",
   "market": {
-    "volume_yi": 14337,
-    "volume_ma20_yi": 16030,
-    "volume_ratio": 0.89,
-    "breadth_up": 1047,
-    "breadth_down": 4078,
-    "breadth_pct": 20.1
+    "volume_yi": 13091,
+    "volume_ma20_yi": 15993,
+    "volume_ratio": 0.82,
+    "breadth_up": 695,
+    "breadth_down": 4476,
+    "breadth_pct": 13.3
   },
   "ew": {
-    "value": 786.97,
-    "ma20": 778.22,
-    "ma60": 819.37,
-    "spread_pct": 1.01
+    "value": 768.91,
+    "ma20": 780.8,
+    "ma60": 816.61,
+    "spread_pct": 1.61
   },
   "regime": {
-    "state": "震荡(修复)",
-    "streak_days": 9,
+    "state": "震荡(衰竭)",
+    "streak_days": 10,
     "pending_transition": null
   },
   "limits": {
     "up_count": 32,
-    "down_count": 22,
-    "max_streak": 4,
+    "down_count": 24,
+    "max_streak": 5,
     "ladder": [
       {
-        "height": 4,
-        "count": 1
-      },
-      {
-        "height": 3,
+        "height": 5,
         "count": 1
       },
       {
         "height": 2,
-        "count": 10
+        "count": 4
       },
       {
         "height": 1,
-        "count": 20
+        "count": 27
       }
     ],
-    "promotion_rate_pct": 14,
-    "fried_rate_pct": 47,
-    "yesterday_premium_pct": 1.4,
-    "auction_one_word_count": 8
+    "promotion_rate_pct": 16,
+    "fried_rate_pct": 36,
+    "yesterday_premium_pct": 1.2,
+    "auction_one_word_count": 6
   },
   "sectors": {
     "top": [
       {
-        "name": "酿酒行业",
-        "pct": 1.8
+        "name": "公路桥梁",
+        "pct": 0.8
       },
       {
-        "name": "农药化肥",
-        "pct": 0.6
-      },
-      {
-        "name": "船舶制造",
-        "pct": 0.6
+        "name": "家电行业",
+        "pct": 0.8
       },
       {
         "name": "金融行业",
         "pct": 0.5
       },
       {
-        "name": "食品行业",
-        "pct": 0.4
+        "name": "酿酒行业",
+        "pct": -0.0
+      },
+      {
+        "name": "医疗器械",
+        "pct": -0.1
       }
     ],
     "bottom": [
       {
-        "name": "次新股",
-        "pct": -5.4
-      },
-      {
-        "name": "电子器件",
-        "pct": -3.6
-      },
-      {
         "name": "摩托车",
-        "pct": -3.5
-      },
-      {
-        "name": "电子信息",
-        "pct": -3.4
+        "pct": -3.7
       },
       {
         "name": "玻璃行业",
+        "pct": -3.1
+      },
+      {
+        "name": "飞机制造",
         "pct": -3.0
+      },
+      {
+        "name": "电子器件",
+        "pct": -3.0
+      },
+      {
+        "name": "房地产",
+        "pct": -2.5
       }
     ]
   },
@@ -101,101 +97,51 @@
     {
       "code": "000573",
       "name": "粤宏远Ａ",
-      "streak": 4,
+      "streak": 5,
       "industry": "房地产开",
-      "tor_f": 1.2,
-      "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 2.1
-    },
-    {
-      "code": "000796",
-      "name": "凯撒旅业",
-      "streak": 3,
-      "industry": "旅游及景",
-      "tor_f": 11.7,
-      "first_seal": "093012",
-      "open_times": 1,
-      "seal_yi": 0.9
-    },
-    {
-      "code": "000736",
-      "name": "中交发展",
-      "streak": 2,
-      "industry": "房地产服",
-      "tor_f": 9.7,
+      "tor_f": 12.3,
       "first_seal": "093000",
       "open_times": 0,
-      "seal_yi": 2.8
+      "seal_yi": 2.3
     },
     {
-      "code": "001325",
-      "name": "元创股份",
+      "code": "002918",
+      "name": "蒙娜丽莎",
       "streak": 2,
-      "industry": "橡胶",
-      "tor_f": 31.9,
-      "first_seal": "130636",
-      "open_times": 6,
-      "seal_yi": 0.9
+      "industry": "家居用品",
+      "tor_f": 20.0,
+      "first_seal": "093000",
+      "open_times": 2,
+      "seal_yi": 3.5
     },
     {
-      "code": "002482",
-      "name": "广田集团",
+      "code": "000795",
+      "name": "英洛华",
       "streak": 2,
-      "industry": "装修装饰",
-      "tor_f": 3.7,
+      "industry": "金属新材",
+      "tor_f": 28.4,
       "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 0.7
-    },
-    {
-      "code": "603293",
-      "name": "埃泰克",
-      "streak": 2,
-      "industry": "汽车零部",
-      "tor_f": 26.4,
-      "first_seal": "143416",
-      "open_times": 1,
+      "open_times": 4,
       "seal_yi": 0.6
     },
     {
-      "code": "603712",
-      "name": "七一二",
+      "code": "002101",
+      "name": "广东鸿图",
       "streak": 2,
-      "industry": "军工电子",
-      "tor_f": 19.1,
-      "first_seal": "093727",
-      "open_times": 2,
-      "seal_yi": 0.3
-    },
-    {
-      "code": "603777",
-      "name": "来伊份",
-      "streak": 2,
-      "industry": "休闲食品",
-      "tor_f": 20.1,
-      "first_seal": "100313",
-      "open_times": 1,
-      "seal_yi": 0.3
-    },
-    {
-      "code": "000525",
-      "name": "红太阳",
-      "streak": 2,
-      "industry": "农化制品",
-      "tor_f": 26.1,
-      "first_seal": "111130",
+      "industry": "汽车零部",
+      "tor_f": 9.6,
+      "first_seal": "093403",
       "open_times": 0,
-      "seal_yi": 0.3
+      "seal_yi": 0.4
     },
     {
-      "code": "603080",
-      "name": "新疆火炬",
+      "code": "603696",
+      "name": "安记食品",
       "streak": 2,
-      "industry": "燃气Ⅱ",
-      "tor_f": 33.3,
-      "first_seal": "111848",
-      "open_times": 8,
+      "industry": "调味发酵",
+      "tor_f": 44.0,
+      "first_seal": "103207",
+      "open_times": 0,
       "seal_yi": 0.3
     }
   ],
@@ -205,33 +151,33 @@
     "g1": [],
     "g1_near": [
       {
-        "l1": "电子",
-        "today_pct": -3.71,
-        "p10_pct": 4.8,
-        "p60_pct": -22.2,
-        "mv_median_yi": 78.0
+        "l1": "建筑装饰",
+        "today_pct": -2.68,
+        "p10_pct": -1.8,
+        "p60_pct": -17.2,
+        "mv_median_yi": 33.0
       },
       {
         "l1": "计算机",
-        "today_pct": -2.73,
-        "p10_pct": 6.1,
-        "p60_pct": -2.8,
-        "mv_median_yi": 46.0
+        "today_pct": -3.02,
+        "p10_pct": 0.3,
+        "p60_pct": -7.2,
+        "mv_median_yi": 45.0
       }
     ],
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
       "fire": false,
-      "dd_pct": -14.1,
+      "dd_pct": -16.1,
       "last3": [
-        -0.63,
         2.17,
-        -1.58
+        -1.58,
+        -2.29
       ]
     },
     "g4": {
       "fire": false,
-      "n": 17
+      "n": 16
     },
     "base_rates": {
       "g1": "T+10 +8.1%/81% (n=234)",
@@ -240,43 +186,43 @@
     }
   },
   "ice": {
-    "red": 1047,
+    "red": 695,
     "total": 5215,
-    "prev_red": 4389,
-    "ice": false,
+    "prev_red": 1047,
+    "ice": true,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": -0.59,
+    "sh_pct": -0.68,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 0,
+    "social_n": 1,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-22",
-    "n_limit_down": 22,
+    "social_asof": "2026-12-23",
+    "n_limit_down": 24,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
   },
   "expect_open": {
-    "n": 9,
-    "below": 7,
-    "below_pct": 77.8,
+    "n": 11,
+    "below": 9,
+    "below_pct": 81.8,
     "sealed_ok": 0,
-    "sealed_below": 3,
+    "sealed_below": 1,
     "below_names": [
+      "中交发展",
+      "力鼎光电",
+      "来伊份",
       "粤宏远Ａ",
-      "三星新材",
-      "峨眉山Ａ",
-      "凯撒旅业",
-      "海能达",
-      "百傲化学"
+      "广田集团",
+      "七一二"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
     "n_limit_up": 32,
-    "n_weak": 9,
+    "n_weak": 10,
     "threshold": 0.05,
     "low_second": [],
     "n_low_second": 0,
@@ -286,7 +232,7 @@
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 14337,
+    "value_yi": 13091,
     "green": false
   }
 }
