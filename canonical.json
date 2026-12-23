@@ -1,23 +1,23 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261223",
-  "generated_at": "2026-12-23T15:51:59+08:00",
+  "generated_at": "2026-12-23T23:19:32+08:00",
   "next_trade_date": "20261224",
   "valid_until": "2026-12-24T16:10:00+08:00",
   "market": {
     "volume_yi": 13091,
-    "volume_ma20_yi": 15993,
+    "volume_ma20_yi": 15994,
     "volume_ratio": 0.82,
     "breadth_up": 695,
     "breadth_down": 4476,
     "breadth_pct": 13.3
   },
   "ew": {
-    "value": 768.91,
-    "ma20": 780.8,
-    "ma60": 816.61,
-    "spread_pct": 1.61
+    "value": 768.72,
+    "ma20": 780.79,
+    "ma60": 816.6,
+    "spread_pct": 1.64
   },
   "regime": {
     "state": "震荡(衰竭)",
@@ -195,8 +195,8 @@
     "sh_pct": -0.68,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 1,
-    "social_hot": false,
+    "social_n": 3,
+    "social_hot": true,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
     "social_asof": "2026-12-23",
     "n_limit_down": 24,
@@ -211,12 +211,12 @@
     "sealed_ok": 0,
     "sealed_below": 1,
     "below_names": [
+      "凯撒旅业",
       "中交发展",
-      "力鼎光电",
       "来伊份",
-      "粤宏远Ａ",
       "广田集团",
-      "七一二"
+      "力鼎光电",
+      "新疆火炬"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
