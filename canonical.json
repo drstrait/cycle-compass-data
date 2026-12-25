@@ -1,20 +1,20 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261225",
-  "generated_at": "2026-12-25T15:51:03+08:00",
+  "generated_at": "2026-12-25T22:44:43+08:00",
   "next_trade_date": "20261228",
   "valid_until": "2026-12-28T16:10:00+08:00",
   "market": {
     "volume_yi": 12191,
-    "volume_ma20_yi": 15544,
+    "volume_ma20_yi": 15548,
     "volume_ratio": 0.78,
     "breadth_up": 712,
-    "breadth_down": 4445,
+    "breadth_down": 4446,
     "breadth_pct": 13.7
   },
   "ew": {
-    "value": 748.94,
+    "value": 748.96,
     "ma20": 782.92,
     "ma60": 811.12,
     "spread_pct": 2.34
@@ -254,8 +254,8 @@
     "sh_pct": -0.73,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 2,
-    "social_hot": false,
+    "social_n": 3,
+    "social_hot": true,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
     "social_asof": "2026-12-25",
     "n_limit_down": 66,
@@ -270,11 +270,11 @@
     "sealed_ok": 1,
     "sealed_below": 2,
     "below_names": [
-      "东方海洋",
-      "恒宝股份",
       "德豪润达",
+      "爱丽家居",
       "嘉美包装",
-      "爱丽家居"
+      "东方海洋",
+      "恒宝股份"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
