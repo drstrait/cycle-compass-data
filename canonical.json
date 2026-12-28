@@ -1,8 +1,8 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261228",
-  "generated_at": "2026-12-28T15:51:03+08:00",
+  "generated_at": "2026-12-28T23:26:14+08:00",
   "next_trade_date": "20261229",
   "valid_until": "2026-12-29T16:10:00+08:00",
   "market": {
@@ -14,10 +14,10 @@
     "breadth_pct": 36.5
   },
   "ew": {
-    "value": 745.37,
-    "ma20": 780.48,
-    "ma60": 808.55,
-    "spread_pct": 0.37
+    "value": 745.44,
+    "ma20": 780.49,
+    "ma60": 808.56,
+    "spread_pct": 0.36
   },
   "regime": {
     "state": "震荡(衰竭)",
@@ -190,7 +190,7 @@
     "sh_pct": -0.11,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 1,
+    "social_n": 2,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
     "social_asof": "2026-12-28",
@@ -206,10 +206,10 @@
     "sealed_ok": 1,
     "sealed_below": 0,
     "below_names": [
+      "广东鸿图",
       "大庆华科",
       "爱丽家居",
-      "恒宝股份",
-      "广东鸿图"
+      "恒宝股份"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
