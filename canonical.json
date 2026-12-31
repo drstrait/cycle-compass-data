@@ -1,178 +1,168 @@
 {
   "version": "1.1",
-  "chain": "2130",
-  "trade_date": "20261230",
-  "generated_at": "2026-12-30T21:35:46+08:00",
-  "next_trade_date": "20261231",
-  "valid_until": "2026-12-31T16:10:00+08:00",
+  "chain": "1550",
+  "trade_date": "20261231",
+  "generated_at": "2026-12-31T15:50:41+08:00",
+  "next_trade_date": "20270104",
+  "valid_until": "2027-01-04T16:10:00+08:00",
   "market": {
-    "volume_yi": 12494,
-    "volume_ma20_yi": 14302,
-    "volume_ratio": 0.87,
-    "breadth_up": 1304,
-    "breadth_down": 3835,
-    "breadth_pct": 25.0
+    "volume_yi": 13067,
+    "volume_ma20_yi": 14141,
+    "volume_ratio": 0.92,
+    "breadth_up": 4432,
+    "breadth_down": 682,
+    "breadth_pct": 85.0
   },
   "ew": {
-    "value": 738.58,
-    "ma20": 775.9,
-    "ma60": 803.22,
-    "spread_pct": 2.26
+    "value": 753.03,
+    "ma20": 773.48,
+    "ma60": 800.86,
+    "spread_pct": -1.2
   },
   "regime": {
     "state": "震荡(衰竭)",
-    "streak_days": 15,
-    "pending_transition": "下降(第1日)"
+    "streak_days": 16,
+    "pending_transition": "下降(第2日)"
   },
   "limits": {
-    "up_count": 41,
-    "down_count": 47,
+    "up_count": 77,
+    "down_count": 16,
     "max_streak": 3,
     "ladder": [
       {
         "height": 3,
-        "count": 1
+        "count": 3
       },
       {
         "height": 2,
-        "count": 7
+        "count": 4
       },
       {
         "height": 1,
-        "count": 33
+        "count": 70
       }
     ],
-    "promotion_rate_pct": 13,
-    "fried_rate_pct": 31,
-    "yesterday_premium_pct": 1.6,
-    "auction_one_word_count": 7
+    "promotion_rate_pct": 17,
+    "fried_rate_pct": 19,
+    "yesterday_premium_pct": 1.4,
+    "auction_one_word_count": 9
   },
   "sectors": {
     "top": [
       {
-        "name": "陶瓷行业",
-        "pct": 4.0
+        "name": "电子信息",
+        "pct": 4.1
       },
       {
-        "name": "船舶制造",
-        "pct": 2.2
+        "name": "汽车制造",
+        "pct": 2.9
       },
       {
-        "name": "酿酒行业",
-        "pct": 1.9
+        "name": "有色金属",
+        "pct": 2.8
       },
       {
-        "name": "供水供气",
-        "pct": 1.2
+        "name": "仪器仪表",
+        "pct": 2.8
       },
       {
-        "name": "煤炭行业",
-        "pct": 1.2
+        "name": "飞机制造",
+        "pct": 2.8
       }
     ],
     "bottom": [
       {
-        "name": "纺织机械",
-        "pct": -3.0
+        "name": "公路桥梁",
+        "pct": -0.4
       },
       {
-        "name": "次新股",
-        "pct": -2.7
+        "name": "家电行业",
+        "pct": -0.4
       },
       {
-        "name": "机械行业",
-        "pct": -2.2
+        "name": "造纸行业",
+        "pct": -0.3
       },
       {
-        "name": "仪器仪表",
-        "pct": -2.2
+        "name": "供水供气",
+        "pct": -0.2
       },
       {
-        "name": "农林牧渔",
-        "pct": -2.0
+        "name": "金融行业",
+        "pct": -0.2
       }
     ]
   },
   "mustread": [
     {
-      "code": "600665",
-      "name": "天地源",
-      "streak": 3,
-      "industry": "房地产开",
-      "tor_f": 1.8,
-      "first_seal": "092501",
-      "open_times": 0,
-      "seal_yi": 0.3
-    },
-    {
       "code": "002912",
       "name": "中新赛克",
-      "streak": 2,
+      "streak": 3,
       "industry": "计算机设",
-      "tor_f": 1.9,
+      "tor_f": 4.2,
       "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 3.0
-    },
-    {
-      "code": "000590",
-      "name": "古汉医药",
-      "streak": 2,
-      "industry": "中药Ⅱ",
-      "tor_f": 12.9,
-      "first_seal": "093000",
       "open_times": 0,
       "seal_yi": 2.8
     },
     {
-      "code": "300779",
-      "name": "惠城环保",
-      "streak": 2,
-      "industry": "环境治理",
-      "tor_f": 5.4,
-      "first_seal": "093006",
-      "open_times": 1,
-      "seal_yi": 2.5
-    },
-    {
-      "code": "002439",
-      "name": "启明星辰",
-      "streak": 2,
-      "industry": "软件开发",
-      "tor_f": 41.4,
-      "first_seal": "094857",
-      "open_times": 7,
-      "seal_yi": 1.2
-    },
-    {
       "code": "003029",
       "name": "吉大正元",
-      "streak": 2,
+      "streak": 3,
       "industry": "软件开发",
-      "tor_f": 12.9,
-      "first_seal": "093009",
-      "open_times": 0,
-      "seal_yi": 0.9
-    },
-    {
-      "code": "000402",
-      "name": "金 融 街",
-      "streak": 2,
-      "industry": "房地产开",
-      "tor_f": 7.6,
-      "first_seal": "092500",
-      "open_times": 0,
-      "seal_yi": 0.2
+      "tor_f": 26.3,
+      "first_seal": "093218",
+      "open_times": 1,
+      "seal_yi": 0.7
     },
     {
       "code": "605255",
       "name": "天普股份",
-      "streak": 2,
+      "streak": 3,
       "industry": "汽车零部",
-      "tor_f": 26.6,
-      "first_seal": "145135",
-      "open_times": 1,
+      "tor_f": 21.1,
+      "first_seal": "141914",
+      "open_times": 8,
       "seal_yi": 0.0
+    },
+    {
+      "code": "600850",
+      "name": "电科数字",
+      "streak": 2,
+      "industry": "IT服务Ⅱ",
+      "tor_f": 7.2,
+      "first_seal": "093003",
+      "open_times": 0,
+      "seal_yi": 1.6
+    },
+    {
+      "code": "601068",
+      "name": "中铝国际",
+      "streak": 2,
+      "industry": "专业工程",
+      "tor_f": 3.5,
+      "first_seal": "092502",
+      "open_times": 0,
+      "seal_yi": 0.6
+    },
+    {
+      "code": "001257",
+      "name": "盛龙股份",
+      "streak": 2,
+      "industry": "小金属",
+      "tor_f": 27.4,
+      "first_seal": "105048",
+      "open_times": 2,
+      "seal_yi": 0.4
+    },
+    {
+      "code": "603458",
+      "name": "勘设股份",
+      "streak": 2,
+      "industry": "工程咨询",
+      "tor_f": 7.0,
+      "first_seal": "112419",
+      "open_times": 0,
+      "seal_yi": 0.1
     }
   ],
   "golden_grid": {
@@ -183,16 +173,16 @@
     "g1_size_note": "行业成员市值中位越小 T+10 越强(汽车/轻工/机械/建筑装饰 +9~+16;有色/军工/电力设备 +4~+5);行业内大市值股 5 日先弹 10 日吐回,小市值 10 日接上",
     "g2": {
       "fire": false,
-      "dd_pct": -16.8,
+      "dd_pct": -15.1,
       "last3": [
-        -0.48,
         0.81,
-        -1.66
+        -1.67,
+        1.96
       ]
     },
     "g4": {
       "fire": false,
-      "n": 16
+      "n": 13
     },
     "base_rates": {
       "g1": "T+10 +8.1%/81% (n=234)",
@@ -201,63 +191,60 @@
     }
   },
   "ice": {
-    "red": 1304,
-    "total": 5216,
-    "prev_red": 3311,
+    "red": 4432,
+    "total": 5217,
+    "prev_red": 1304,
     "ice": false,
     "ice2": false,
     "threshold": 1000,
-    "sh_pct": 0.59,
+    "sh_pct": 0.76,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 0,
+    "social_n": 1,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-30",
-    "n_limit_down": 47,
+    "social_asof": "2026-12-31",
+    "n_limit_down": 16,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
     "base_rate": "后5日等权 +0.5~+2.6%/52–80%;二冰 +2.25%/71%;共振冰点 +1.90%/63%、涨停数 +114%(n=70);仅情绪冰点 +0.51%/60%;冰点·出圈 T+20 +4.22%/68%(n=66)vs 冰点无出圈 +0.45%/53%(n=111);跌停潮(跌停≥60)后5日 +2.9%/71%、后10日 +4.53%(n=45)"
   },
   "expect_open": {
-    "n": 7,
-    "below": 3,
-    "below_pct": 42.9,
-    "sealed_ok": 1,
-    "sealed_below": 0,
+    "n": 8,
+    "below": 6,
+    "below_pct": 75.0,
+    "sealed_ok": 2,
+    "sealed_below": 1,
     "below_names": [
-      "欣贺股份",
-      "通鼎互联",
-      "日发精机"
+      "启明星辰",
+      "中新赛克",
+      "惠城环保",
+      "金 融 街",
+      "天地源",
+      "古汉医药"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
   "weak_seal": {
-    "n_limit_up": 41,
-    "n_weak": 7,
+    "n_limit_up": 76,
+    "n_weak": 24,
     "threshold": 0.05,
     "low_second": [
       {
-        "name": "金 融 街",
+        "name": "勘设股份",
         "weak": false,
-        "seal_ratio": 0.087,
+        "seal_ratio": 0.092,
         "pos60": 0.28
-      },
-      {
-        "name": "天普股份",
-        "weak": true,
-        "seal_ratio": 0.011,
-        "pos60": 0.15
       }
     ],
-    "n_low_second": 2,
-    "n_low_second_weak": 1,
+    "n_low_second": 1,
+    "n_low_second_weak": 0,
     "note": "可买性标记,不计质量",
     "base_rate": "低位二板弱封 T+5 +7.0%/74%(硬封 +9.6%);全体二板弱封 −3.8%/38%"
   },
   "j1": {
     "threshold_yi": 23000,
-    "value_yi": 12494,
+    "value_yi": 13067,
     "green": false
   }
 }
