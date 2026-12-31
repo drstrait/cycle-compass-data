@@ -1,23 +1,23 @@
 {
   "version": "1.1",
-  "chain": "1550",
+  "chain": "2130",
   "trade_date": "20261231",
-  "generated_at": "2026-12-31T15:50:41+08:00",
+  "generated_at": "2026-12-31T21:35:29+08:00",
   "next_trade_date": "20270104",
   "valid_until": "2027-01-04T16:10:00+08:00",
   "market": {
     "volume_yi": 13067,
-    "volume_ma20_yi": 14141,
+    "volume_ma20_yi": 14142,
     "volume_ratio": 0.92,
     "breadth_up": 4432,
     "breadth_down": 682,
     "breadth_pct": 85.0
   },
   "ew": {
-    "value": 753.03,
-    "ma20": 773.48,
-    "ma60": 800.86,
-    "spread_pct": -1.2
+    "value": 752.93,
+    "ma20": 773.47,
+    "ma60": 800.85,
+    "spread_pct": -1.18
   },
   "regime": {
     "state": "震荡(衰竭)",
@@ -200,7 +200,7 @@
     "sh_pct": 0.76,
     "resonant": false,
     "resonant_rule": "ice ∧ 上证当日 ≤ −1.5%",
-    "social_n": 1,
+    "social_n": 2,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
     "social_asof": "2026-12-31",
@@ -216,12 +216,12 @@
     "sealed_ok": 2,
     "sealed_below": 1,
     "below_names": [
-      "启明星辰",
-      "中新赛克",
-      "惠城环保",
       "金 融 街",
+      "惠城环保",
+      "古汉医药",
+      "启明星辰",
       "天地源",
-      "古汉医药"
+      "中新赛克"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
   },
