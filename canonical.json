@@ -1,8 +1,8 @@
 {
   "version": "1.1",
-  "chain": "2130",
+  "chain": "1550",
   "trade_date": "20261231",
-  "generated_at": "2026-12-31T21:35:29+08:00",
+  "generated_at": "2027-01-01T15:50:09+08:00",
   "next_trade_date": "20270104",
   "valid_until": "2027-01-04T16:10:00+08:00",
   "market": {
@@ -203,7 +203,7 @@
     "social_n": 2,
     "social_hot": false,
     "social_rule": "ice ∧ 微博热搜股市类词条 ≥3(国内口径)",
-    "social_asof": "2026-12-31",
+    "social_asof": "2027-01-01",
     "n_limit_down": 16,
     "limit_down_pour": false,
     "pour_rule": "当日跌停 ≥60 只",
@@ -216,11 +216,11 @@
     "sealed_ok": 2,
     "sealed_below": 1,
     "below_names": [
-      "金 融 街",
-      "惠城环保",
-      "古汉医药",
       "启明星辰",
+      "惠城环保",
+      "金 融 街",
       "天地源",
+      "古汉医药",
       "中新赛克"
     ],
     "base_rate": "符合预期 封板60%/T+1 +2.7%;不及预期 34%/−0.7%"
